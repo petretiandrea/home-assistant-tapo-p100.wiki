@@ -3,7 +3,7 @@ This wiki aim to clarify how request for a new device support of TAPO series.
 
 First, you need to install `python3.7` and `pip`. After that, follow these steps:
 
-1. install plugp100 using pip: `pip install plugp100`
+1. install plugp100 using pip: `pip install plugp100` (>= 2.1.8)
 2. create a new python file, like `main.py` with following content:
 ```python
 import asyncio
