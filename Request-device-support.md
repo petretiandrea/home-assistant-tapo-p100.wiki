@@ -13,7 +13,7 @@ async def main():
     # create generic tapo api
     sw = TapoApiClient("<ip>", "<email>", "<passwd>")
     await sw.login()
-    print(await sw.get_state())
+    print(await sw.get_state_as_dict())
 
 loop = asyncio.get_event_loop()
 loop.run_until_complete(main())
